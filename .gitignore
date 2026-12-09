@@ -30,5 +30,8 @@ data/
 # Keras
 .keras
 
+# Scikit-learn
+scikit_learn_data
+
 # tests
 __pycache__/
